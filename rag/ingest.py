@@ -21,7 +21,7 @@ MAX_EMBED_ATTEMPTS = 8
 CACHE_PATH = Path(__file__).resolve().parent / "cache/.embedding_cache.json"
 RESULTS_PATH = Path(__file__).with_name("results") / "ingestion.json"
 
-# Only the graph build installed by the merged-source importer is indexed.
+# đọc dữ liệu Knowledge Graph để chuẩn bị cho RAG
 READ_GRAPH = """
 MATCH (state:DiabetesKBState {kb_id:$kb_id})
 MATCH (n:DiabetesKBPassage {kb_id:$kb_id,build_id:state.graph_build_id})

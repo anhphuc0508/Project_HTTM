@@ -24,7 +24,9 @@ function Test-ProjectBackend {
                 $health.model_schema_version -eq 'brfss2023-v1' -and
                 $health.capabilities -contains 'chat' -and
                 $health.capabilities -contains 'predict' -and
-                $health.capabilities -contains 'analyze')
+                $health.capabilities -contains 'analyze' -and
+                $health.ui_languages -contains 'vi' -and
+                $health.ui_languages -contains 'en')
     }
     catch {
         return $false
@@ -105,7 +107,7 @@ try {
         try { $existingHealth = Invoke-RestMethod -Uri "$backendUrl/health" -TimeoutSec 2 }
         catch { }
         if ($existingHealth.service -eq 'diabetes_multiagent') {
-            throw "The backend on port $ApiPort uses an older model. Stop the old project with Ctrl+C, then run again; or choose -ApiPort 8001."
+            throw "The backend on port $ApiPort is outdated. Stop the old project with Ctrl+C, then run again; or choose -ApiPort 8001."
         }
         Write-Host 'Starting the FastAPI backend...'
         $backendProcess = Start-Process -FilePath $PythonExe -WorkingDirectory $PSScriptRoot `
