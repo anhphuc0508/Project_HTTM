@@ -1,0 +1,86 @@
+{
+  "status": "verified",
+  "checked_at_utc": "2026-11-27T08:14:58.458502+00:00",
+  "build_id": "74bb5cc690b21249ba4a0d74",
+  "source_documents": {
+    "pdf": 1,
+    "longchau": 10,
+    "who": 1
+  },
+  "source_cyphers": [
+    "D:\\Hoc_Tap\\He_thong_thong_minh\\slide-assign_01\\project\\knowledge_graph\\results\\longchau.cypher",
+    "D:\\Hoc_Tap\\He_thong_thong_minh\\slide-assign_01\\project\\knowledge_graph\\results\\who.cypher",
+    "D:\\Hoc_Tap\\He_thong_thong_minh\\slide-assign_01\\project\\knowledge_graph\\results\\pdf.cypher"
+  ],
+  "final_cypher": "knowledge_graph\\DB_diabet.cypher",
+  "source_kinds": [
+    "longchau",
+    "pdf",
+    "who"
+  ],
+  "graph_counts": {
+    "nodes": 335,
+    "relationships": 1556
+  },
+  "entity_count": 247,
+  "semantic_relation_count": 96,
+  "rag_chunks": 108,
+  "vector_index_state": "ONLINE",
+  "chat_status": 200,
+  "answer": "Tiền đái tháo đường là tình trạng bệnh lý mà nồng độ glucose trong máu cao hơn mức bình thường nhưng chưa đạt đến tiêu chí chẩn đoán đái tháo đường [1]. Đây được xem là giai đoạn trung gian giữa người bình thường và bệnh đái tháo đường típ 2 [1].\n\nTheo Hướng dẫn chẩn đoán và điều trị tiền đái tháo đường của Bộ Y tế (2020), chẩn đoán tiền đái tháo đường khi bệnh nhân có một trong các rối loạn sau [4]:\n\n*   **Rối loạn glucose máu lúc đói (IFG):** Nồng độ glucose huyết tương lúc đói từ 100 - 125 mg/dL (5,6 - 6,9 mmol/L). Xét nghiệm này được thực hiện sau khi nhịn ăn ít nhất 8 giờ [4].\n*   **Rối loạn dung nạp glucose (IGT):** Nồng độ glucose huyết tương sau 2 giờ từ 140 - 199 mg/dL (7,8 - 11,0 mmol/L) khi thực hiện nghiệm pháp dung nạp glucose đường uống với 75g glucose [4].\n*   **HbA1c:** Chỉ số HbA1c nằm trong khoảng 5,7 – 6,4% [4].\n\nTình trạng này liên quan đến các yếu tố nguy cơ tương tự như bệnh đái tháo đường, bao gồm thừa cân, béo phì, rối loạn lipid máu, tăng huyết áp và ít hoạt động thể lực [1].\n\n*Nguồn tham khảo: Bộ Y tế, \"Hướng dẫn chẩn đoán và điều trị tiền đái tháo đường (3087/QĐ-BYT, 2020)\", trang 6.*\n\nNếu bạn có lo ngại về sức khỏe hoặc các chỉ số xét nghiệm, vui lòng tham khảo ý kiến của nhân viên y tế để được tư vấn và chẩn đoán chính xác.",
+  "sources": [
+    {
+      "publisher": "Bộ Y tế",
+      "urls": [
+        "urn:sha256:c329ac9fa2f0162a47cdeb8cfb7673a2e15c5aaced15c7f6f0e8fe13d560e338"
+      ],
+      "source_file": "3087_QD-BYT_Huong-dan-chan-doan-va-dieu-tri-tien-dai-thao-duong-1.pdf",
+      "page_number": 6
+    },
+    {
+      "publisher": "Bộ Y tế",
+      "urls": [
+        "urn:sha256:c329ac9fa2f0162a47cdeb8cfb7673a2e15c5aaced15c7f6f0e8fe13d560e338"
+      ],
+      "source_file": "3087_QD-BYT_Huong-dan-chan-doan-va-dieu-tri-tien-dai-thao-duong-1.pdf",
+      "page_number": 18
+    },
+    {
+      "publisher": "Bộ Y tế",
+      "urls": [
+        "urn:sha256:c329ac9fa2f0162a47cdeb8cfb7673a2e15c5aaced15c7f6f0e8fe13d560e338"
+      ],
+      "source_file": "3087_QD-BYT_Huong-dan-chan-doan-va-dieu-tri-tien-dai-thao-duong-1.pdf",
+      "page_number": 2
+    },
+    {
+      "publisher": "Bộ Y tế",
+      "urls": [
+        "urn:sha256:c329ac9fa2f0162a47cdeb8cfb7673a2e15c5aaced15c7f6f0e8fe13d560e338"
+      ],
+      "source_file": "3087_QD-BYT_Huong-dan-chan-doan-va-dieu-tri-tien-dai-thao-duong-1.pdf",
+      "page_number": 6
+    },
+    {
+      "publisher": "Bộ Y tế",
+      "urls": [
+        "urn:sha256:c329ac9fa2f0162a47cdeb8cfb7673a2e15c5aaced15c7f6f0e8fe13d560e338"
+      ],
+      "source_file": "3087_QD-BYT_Huong-dan-chan-doan-va-dieu-tri-tien-dai-thao-duong-1.pdf",
+      "page_number": 4
+    }
+  ],
+  "image_policy": "ignored_no_ocr",
+  "neo4j_export_removed": true,
+  "clinical_validation": false,
+  "cleanup": {
+    "removed": [
+      "local_neo4j.py",
+      "test_pipeline.py",
+      "web_sources.py"
+    ],
+    "database_runtime": ".runtime/neo4j",
+    "url_list": "knowledge_graph/sources/links.json",
+    "full_pipeline_rechecked": true
+  }
+}

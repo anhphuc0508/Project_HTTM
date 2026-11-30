@@ -1,0 +1,580 @@
+{
+  "method": "Unique linkage on 14 non-outcome fields, monotonic source-row window; first 10000 CDC records",
+  "matching_keys": [
+    "WGHT (lbs)",
+    "HGHT (ft)",
+    "SEX",
+    "AGE",
+    "EDUCATION_LEVEL",
+    "GEN_HLTH",
+    "EXER_STATUS",
+    "PHYS_HLTH_DAYS",
+    "MENT_HLTH_DAYS",
+    "MARITAL_STATUS",
+    "INCOME_LEVEL",
+    "COST_STATUS",
+    "DCTR_STATUS",
+    "EMPLOYMENT_STATUS"
+  ],
+  "matched_unique_profiles": 8525,
+  "field_code_pairs": {
+    "DIABETES_STATUS": {
+      "cdc_variable": "DIABETE4",
+      "pairs": [
+        {
+          "raw": 1,
+          "cleaned": 3,
+          "count": 1233
+        },
+        {
+          "raw": 2,
+          "cleaned": 2,
+          "count": 68
+        },
+        {
+          "raw": 3,
+          "cleaned": 0,
+          "count": 7070
+        },
+        {
+          "raw": 4,
+          "cleaned": 1,
+          "count": 154
+        }
+      ]
+    },
+    "SEX": {
+      "cdc_variable": "SEXVAR",
+      "pairs": [
+        {
+          "raw": 1,
+          "cleaned": 1,
+          "count": 4021
+        },
+        {
+          "raw": 2,
+          "cleaned": 0,
+          "count": 4504
+        }
+      ]
+    },
+    "AGE": {
+      "cdc_variable": "_AGE_G",
+      "pairs": [
+        {
+          "raw": 1,
+          "cleaned": 0,
+          "count": 497
+        },
+        {
+          "raw": 2,
+          "cleaned": 1,
+          "count": 932
+        },
+        {
+          "raw": 3,
+          "cleaned": 2,
+          "count": 1154
+        },
+        {
+          "raw": 4,
+          "cleaned": 3,
+          "count": 1267
+        },
+        {
+          "raw": 5,
+          "cleaned": 4,
+          "count": 1560
+        },
+        {
+          "raw": 6,
+          "cleaned": 5,
+          "count": 3115
+        }
+      ]
+    },
+    "EDUCATION_LEVEL": {
+      "cdc_variable": "EDUCA",
+      "pairs": [
+        {
+          "raw": 1,
+          "cleaned": 0,
+          "count": 4
+        },
+        {
+          "raw": 2,
+          "cleaned": 1,
+          "count": 100
+        },
+        {
+          "raw": 3,
+          "cleaned": 2,
+          "count": 381
+        },
+        {
+          "raw": 4,
+          "cleaned": 3,
+          "count": 2317
+        },
+        {
+          "raw": 5,
+          "cleaned": 4,
+          "count": 2497
+        },
+        {
+          "raw": 6,
+          "cleaned": 5,
+          "count": 3200
+        }
+      ]
+    },
+    "GEN_HLTH": {
+      "cdc_variable": "GENHLTH",
+      "pairs": [
+        {
+          "raw": 1,
+          "cleaned": 5,
+          "count": 1083
+        },
+        {
+          "raw": 2,
+          "cleaned": 4,
+          "count": 2600
+        },
+        {
+          "raw": 3,
+          "cleaned": 3,
+          "count": 2938
+        },
+        {
+          "raw": 4,
+          "cleaned": 2,
+          "count": 1399
+        },
+        {
+          "raw": 5,
+          "cleaned": 1,
+          "count": 474
+        }
+      ]
+    },
+    "EMPLOYMENT_STATUS": {
+      "cdc_variable": "EMPLOY1",
+      "pairs": [
+        {
+          "raw": 1,
+          "cleaned": 1,
+          "count": 3513
+        },
+        {
+          "raw": 2,
+          "cleaned": 2,
+          "count": 770
+        },
+        {
+          "raw": 3,
+          "cleaned": 3,
+          "count": 166
+        },
+        {
+          "raw": 4,
+          "cleaned": 4,
+          "count": 204
+        },
+        {
+          "raw": 5,
+          "cleaned": 5,
+          "count": 355
+        },
+        {
+          "raw": 6,
+          "cleaned": 6,
+          "count": 158
+        },
+        {
+          "raw": 7,
+          "cleaned": 7,
+          "count": 2690
+        },
+        {
+          "raw": 8,
+          "cleaned": 0,
+          "count": 601
+        }
+      ]
+    },
+    "HIGH_BP": {
+      "cdc_variable": "BPHIGH6",
+      "pairs": [
+        {
+          "raw": 1,
+          "cleaned": 3,
+          "count": 3829
+        },
+        {
+          "raw": 2,
+          "cleaned": 2,
+          "count": 119
+        },
+        {
+          "raw": 3,
+          "cleaned": 0,
+          "count": 4457
+        },
+        {
+          "raw": 4,
+          "cleaned": 1,
+          "count": 91
+        }
+      ]
+    },
+    "SMOK_STATUS": {
+      "cdc_variable": "_SMOKER3",
+      "pairs": [
+        {
+          "raw": 1,
+          "cleaned": 3,
+          "count": 819
+        },
+        {
+          "raw": 2,
+          "cleaned": 2,
+          "count": 377
+        },
+        {
+          "raw": 3,
+          "cleaned": 1,
+          "count": 2302
+        },
+        {
+          "raw": 4,
+          "cleaned": 0,
+          "count": 4869
+        }
+      ]
+    },
+    "CHKP_STATUS": {
+      "cdc_variable": "CHECKUP1",
+      "pairs": [
+        {
+          "raw": 1,
+          "cleaned": 1,
+          "count": 6611
+        },
+        {
+          "raw": 2,
+          "cleaned": 2,
+          "count": 772
+        },
+        {
+          "raw": 3,
+          "cleaned": 3,
+          "count": 477
+        },
+        {
+          "raw": 4,
+          "cleaned": 4,
+          "count": 472
+        },
+        {
+          "raw": 8,
+          "cleaned": 0,
+          "count": 69
+        }
+      ]
+    },
+    "DCTR_STATUS": {
+      "cdc_variable": "PERSDOC3",
+      "pairs": [
+        {
+          "raw": 1,
+          "cleaned": 1,
+          "count": 4252
+        },
+        {
+          "raw": 2,
+          "cleaned": 2,
+          "count": 2886
+        },
+        {
+          "raw": 3,
+          "cleaned": 0,
+          "count": 1295
+        }
+      ]
+    },
+    "INSR_STATUS": {
+      "cdc_variable": "PRIMINS1",
+      "pairs": [
+        {
+          "raw": 1,
+          "cleaned": 1,
+          "count": 2834
+        },
+        {
+          "raw": 2,
+          "cleaned": 2,
+          "count": 550
+        },
+        {
+          "raw": 3,
+          "cleaned": 3,
+          "count": 2550
+        },
+        {
+          "raw": 4,
+          "cleaned": 4,
+          "count": 12
+        },
+        {
+          "raw": 5,
+          "cleaned": 5,
+          "count": 723
+        },
+        {
+          "raw": 7,
+          "cleaned": 7,
+          "count": 517
+        },
+        {
+          "raw": 8,
+          "cleaned": 8,
+          "count": 173
+        },
+        {
+          "raw": 9,
+          "cleaned": 9,
+          "count": 248
+        },
+        {
+          "raw": 10,
+          "cleaned": 10,
+          "count": 195
+        },
+        {
+          "raw": 88,
+          "cleaned": 0,
+          "count": 487
+        }
+      ]
+    },
+    "COST_STATUS": {
+      "cdc_variable": "MEDCOST1",
+      "pairs": [
+        {
+          "raw": 1,
+          "cleaned": 1,
+          "count": 857
+        },
+        {
+          "raw": 2,
+          "cleaned": 0,
+          "count": 7645
+        }
+      ]
+    },
+    "EXER_STATUS": {
+      "cdc_variable": "EXERANY2",
+      "pairs": [
+        {
+          "raw": 1,
+          "cleaned": 1,
+          "count": 6366
+        },
+        {
+          "raw": 2,
+          "cleaned": 0,
+          "count": 2140
+        }
+      ]
+    },
+    "HIGH_CHOL": {
+      "cdc_variable": "TOLDHI3",
+      "pairs": [
+        {
+          "raw": 1,
+          "cleaned": 1,
+          "count": 3171
+        },
+        {
+          "raw": 2,
+          "cleaned": 0,
+          "count": 4131
+        }
+      ]
+    },
+    "CHOL_MEDS": {
+      "cdc_variable": "CHOLMED3",
+      "pairs": [
+        {
+          "raw": 1,
+          "cleaned": 1,
+          "count": 2326
+        },
+        {
+          "raw": 2,
+          "cleaned": 0,
+          "count": 5005
+        }
+      ]
+    },
+    "HAD_STROKE": {
+      "cdc_variable": "CVDSTRK3",
+      "pairs": [
+        {
+          "raw": 1,
+          "cleaned": 1,
+          "count": 436
+        },
+        {
+          "raw": 2,
+          "cleaned": 0,
+          "count": 8063
+        }
+      ]
+    },
+    "HAD_HEARTDISEASE": {
+      "cdc_variable": "CVDCRHD4",
+      "pairs": [
+        {
+          "raw": 1,
+          "cleaned": 1,
+          "count": 490
+        },
+        {
+          "raw": 2,
+          "cleaned": 0,
+          "count": 7944
+        }
+      ]
+    },
+    "BP_MEDS": {
+      "cdc_variable": "BPMEDS1",
+      "pairs": [
+        {
+          "raw": 1,
+          "cleaned": 1,
+          "count": 3047
+        },
+        {
+          "raw": 2,
+          "cleaned": 0,
+          "count": 774
+        }
+      ]
+    },
+    "ALHL_STATUS": {
+      "cdc_variable": "AVEDRNK3",
+      "pairs": [
+        {
+          "raw": 1,
+          "cleaned": 1,
+          "count": 1731
+        },
+        {
+          "raw": 2,
+          "cleaned": 2,
+          "count": 1209
+        },
+        {
+          "raw": 3,
+          "cleaned": 3,
+          "count": 518
+        },
+        {
+          "raw": 4,
+          "cleaned": 4,
+          "count": 203
+        },
+        {
+          "raw": 5,
+          "cleaned": 5,
+          "count": 110
+        },
+        {
+          "raw": 6,
+          "cleaned": 6,
+          "count": 104
+        },
+        {
+          "raw": 7,
+          "cleaned": 7,
+          "count": 22
+        },
+        {
+          "raw": 8,
+          "cleaned": 8,
+          "count": 24
+        },
+        {
+          "raw": 9,
+          "cleaned": 9,
+          "count": 4
+        },
+        {
+          "raw": 10,
+          "cleaned": 10,
+          "count": 32
+        },
+        {
+          "raw": 12,
+          "cleaned": 12,
+          "count": 14
+        },
+        {
+          "raw": 13,
+          "cleaned": 13,
+          "count": 1
+        },
+        {
+          "raw": 14,
+          "cleaned": 14,
+          "count": 2
+        },
+        {
+          "raw": 15,
+          "cleaned": 15,
+          "count": 9
+        },
+        {
+          "raw": 16,
+          "cleaned": 16,
+          "count": 2
+        },
+        {
+          "raw": 18,
+          "cleaned": 18,
+          "count": 1
+        },
+        {
+          "raw": 20,
+          "cleaned": 20,
+          "count": 3
+        },
+        {
+          "raw": 40,
+          "cleaned": 40,
+          "count": 1
+        },
+        {
+          "raw": 88,
+          "cleaned": 0,
+          "count": 8
+        }
+      ]
+    }
+  },
+  "all_matched_targets_agree": true,
+  "cdc_raw_url": "https://www.cdc.gov/brfss/annual_data/2023/files/LLCP2023XPT.zip",
+  "cdc_codebook_url": "https://www.cdc.gov/brfss/annual_data/2023/zip/codebook23_llcp-v2-508.zip",
+  "cdc_zip_sha256": "d1ab80e4806a1d07bd3e40ec78c971ad9ff920f3ea5f6049780aeaa41ff31f43",
+  "cleaned_sha256": "d7db15b00f4f8d4c9973e8cbb400eceaf0790911bc89103a8440122723675ae6",
+  "cleaned_source": "Assignment_05/data/Diabetes/2023_BRFSS_CLEANED.csv",
+  "target_meanings": {
+    "0": "No diabetes reported",
+    "1": "Pre-diabetes or borderline diabetes",
+    "2": "Female told diabetes only during pregnancy",
+    "3": "Ever told diabetes"
+  },
+  "scope": "Empirical reconstruction on matched profiles; not a complete audit of all rows. Original third-party cleaning script unavailable."
+}

@@ -1,0 +1,5 @@
+config/.env
+__pycache__/
+rag/cache/
+.streamlit/secrets.toml
+.runtime/

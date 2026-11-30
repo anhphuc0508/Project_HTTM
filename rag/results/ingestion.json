@@ -1,0 +1,24 @@
+{
+  "status": "indexed_and_verified",
+  "checked_at_utc": "2026-11-27T08:31:17.252062+00:00",
+  "kb_id": "diabetes_pdf_v1",
+  "build_id": "74bb5cc690b21249ba4a0d74",
+  "source_nodes": 64,
+  "chunks": 108,
+  "passages": 64,
+  "embedding_model": "gemini-embedding-001",
+  "dimensions": 1536,
+  "index": "diabetes_pdf_vector_v1",
+  "project_id": "diabetes_pdf_v1",
+  "publishers": [
+    "Bộ Y tế",
+    "Long Châu",
+    "WHO"
+  ],
+  "vector_index": [
+    {
+      "name": "diabetes_pdf_vector_v1",
+      "state": "ONLINE"
+    }
+  ]
+}

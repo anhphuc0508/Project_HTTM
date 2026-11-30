@@ -1,0 +1,129 @@
+{
+  "trained_at_utc": "2026-11-14T09:48:21.747771+00:00",
+  "schema_version": "brfss2023-v1",
+  "architecture": "MLP 115-128-64-4 with ReLU and dropout",
+  "raw_feature_count": 26,
+  "encoded_feature_count": 115,
+  "framework": "PyTorch",
+  "features": [
+    "SEX",
+    "AGE",
+    "WGHT (lbs)",
+    "HGHT (ft)",
+    "BMI",
+    "EDUCATION_LEVEL",
+    "EMPLOYMENT_STATUS",
+    "INCOME_LEVEL",
+    "MARITAL_STATUS",
+    "INSR_STATUS",
+    "DCTR_STATUS",
+    "COST_STATUS",
+    "CHKP_STATUS",
+    "GEN_HLTH",
+    "PHYS_HLTH_DAYS",
+    "MENT_HLTH_DAYS",
+    "POOR_HLTH_DAYS",
+    "SMOK_STATUS",
+    "ALHL_STATUS",
+    "EXER_STATUS",
+    "HIGH_BP",
+    "BP_MEDS",
+    "HIGH_CHOL",
+    "CHOL_MEDS",
+    "HAD_STROKE",
+    "HAD_HEARTDISEASE"
+  ],
+  "target": "DIABETES_STATUS",
+  "classes": {
+    "0": {
+      "label": "no_diabetes",
+      "display_name": "Không ghi nhận tiểu đường"
+    },
+    "1": {
+      "label": "prediabetes",
+      "display_name": "Tiền tiểu đường"
+    },
+    "2": {
+      "label": "pregnancy_only_diabetes",
+      "display_name": "Từng mắc chỉ khi mang thai"
+    },
+    "3": {
+      "label": "diabetes",
+      "display_name": "Tiểu đường"
+    }
+  },
+  "label_mapping_status": "reconstructed_from_cdc_record_linkage",
+  "decision_method": "argmax_softmax",
+  "seed": 42,
+  "best_epoch": 10,
+  "checkpoint_selection": "Highest validation macro-F1; patience 10. Test evaluated after selection.",
+  "split": {
+    "train": 236536,
+    "validation": 78823,
+    "test": 78839
+  },
+  "split_method": "60/20/20 stratified feature-vector groups; identical inputs never cross splits",
+  "all_rows_retained": true,
+  "class_counts": {
+    "0": 326947,
+    "1": 9744,
+    "2": 2878,
+    "3": 54629
+  },
+  "class_weights": [
+    0.5490183192496887,
+    3.1804547642904106,
+    5.851570741174485,
+    1.3431384392602714
+  ],
+  "class_weight_method": "sqrt inverse training frequency",
+  "data_sha256": "d7db15b00f4f8d4c9973e8cbb400eceaf0790911bc89103a8440122723675ae6",
+  "model_sha256": "49122a2df8094cbba3a54f0cad4e8e6b2536e67d907b4ed6173acc7087e2dac5",
+  "preprocessing_sha256": "746297b4af436a9b1a8e9d4ce8ec7e608d000479ac1cf5796f2318a8e6670b29",
+  "dataset": "BRFSS 2023 cleaned CSV copied from Assignment_05/data/Diabetes/2023_BRFSS_CLEANED.csv",
+  "source": "Assignment_05/data/Diabetes/2023_BRFSS_CLEANED.csv",
+  "background_source": "https://www.cdc.gov/brfss/annual_data/annual_2023.html",
+  "limitations": [
+    "Self-reported US survey data; not externally or clinically validated",
+    "Rare outcome classes and missing/non-applicable survey responses limit reliability",
+    "Single grouped split; survey weights and participant identifiers unavailable in cleaned file",
+    "Class-reweighted softmax scores are not calibrated personal medical risk",
+    "Cleaned codes reconstructed by unique linkage of 8525 profiles to the first 10000 CDC BRFSS 2023 records and interpreted with the CDC codebook. All matched targets agree. Original third-party cleaning script is unavailable."
+  ],
+  "preprocessing": "Exclude constant YEAR. Train-only numeric median + missing indicators + scaling; categorical missing=-1 + one-hot. Zero remains valid.",
+  "feature_reference": {
+    "WGHT (lbs)": {
+      "min": 50.0,
+      "max": 750.0
+    },
+    "HGHT (ft)": {
+      "min": 2.07,
+      "max": 8.2
+    },
+    "BMI": {
+      "min": 6.09,
+      "max": 196.34
+    },
+    "PHYS_HLTH_DAYS": {
+      "min": 0.0,
+      "max": 30.0
+    },
+    "MENT_HLTH_DAYS": {
+      "min": 0.0,
+      "max": 30.0
+    },
+    "POOR_HLTH_DAYS": {
+      "min": 0.0,
+      "max": 30.0
+    },
+    "ALHL_STATUS": {
+      "min": 0.0,
+      "max": 76.0
+    }
+  },
+  "environment": {
+    "torch": "2.10.0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3"
+  }
+}

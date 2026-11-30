@@ -1,0 +1,14 @@
+{
+  "version": "technical-rules-brfss-v2",
+  "review_status": "educational_not_clinically_reviewed",
+  "purpose": "BRFSS data quality and model review; no diagnostic or treatment thresholds.",
+  "rules": [
+    {"id": "MISSING_IMPUTATION", "enabled": true, "severity": "info", "condition": "explicit null inputs"},
+    {"id": "MANY_MISSING", "enabled": true, "severity": "review", "condition": "missing fraction >= fraction", "fraction": 0.5},
+    {"id": "OUTSIDE_TRAIN_RANGE", "enabled": true, "severity": "review", "condition": "numeric input outside observed training range"},
+    {"id": "SMALL_CLASS_MARGIN", "enabled": true, "severity": "review", "condition": "top two class scores differ by at most margin", "margin": 0.1},
+    {"id": "RARE_CLASS", "enabled": true, "severity": "review", "condition": "predicted class 1 or 2"},
+    {"id": "PREGNANCY_CLASS_REVIEW", "enabled": true, "severity": "review", "condition": "predicted pregnancy-only class with male sex code"},
+    {"id": "RESEARCH_SCOPE", "enabled": true, "severity": "info", "condition": "always; no clinical validation"}
+  ]
+}

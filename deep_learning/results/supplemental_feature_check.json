@@ -1,0 +1,369 @@
+{
+  "checked_at_utc": "2026-11-16T13:53:58.539462+00:00",
+  "method": "Permutation of original raw columns on saved validation rows; 3 shuffles per field and whole group",
+  "validation_rows": 78823,
+  "model_sha256": "49122a2df8094cbba3a54f0cad4e8e6b2536e67d907b4ed6173acc7087e2dac5",
+  "data_sha256": "d7db15b00f4f8d4c9973e8cbb400eceaf0790911bc89103a8440122723675ae6",
+  "split_sha256": "c35470b0e93111e2cb2da2303f71d4e7fe8d0604ce36eeabbac6022dd71cd095",
+  "baseline": {
+    "macro_f1": 0.37191065392017,
+    "accuracy": 0.8009844842241478,
+    "diabetes_recall": 0.5788558352402746,
+    "diabetes_precision": 0.4163539403515702
+  },
+  "features": [
+    {
+      "fields": [
+        "EDUCATION_LEVEL"
+      ],
+      "display_names": [
+        "Trình độ học vấn"
+      ],
+      "shuffled_mean": {
+        "macro_f1": 0.3686118812640078,
+        "accuracy": 0.7997834811328334,
+        "diabetes_recall": 0.5760183066361556,
+        "diabetes_precision": 0.41405861082829865
+      },
+      "macro_f1_drop": 0.0032987726561621855,
+      "macro_f1_shuffle_std": 0.000564203340458597,
+      "diabetes_recall_drop": 0.0028375286041190106,
+      "repetitions": [
+        {
+          "macro_f1": 0.369330132639457,
+          "accuracy": 0.7997031323344709,
+          "diabetes_recall": 0.5756521739130435,
+          "diabetes_precision": 0.41407690281801424
+        },
+        {
+          "macro_f1": 0.3679517998730212,
+          "accuracy": 0.7998807454676934,
+          "diabetes_recall": 0.5762929061784897,
+          "diabetes_precision": 0.4139109854710407
+        },
+        {
+          "macro_f1": 0.3685537112795451,
+          "accuracy": 0.7997665655963361,
+          "diabetes_recall": 0.5761098398169336,
+          "diabetes_precision": 0.414187944195841
+        }
+      ]
+    },
+    {
+      "fields": [
+        "EMPLOYMENT_STATUS"
+      ],
+      "display_names": [
+        "Tình trạng việc làm"
+      ],
+      "shuffled_mean": {
+        "macro_f1": 0.3702244537347321,
+        "accuracy": 0.8015722991174319,
+        "diabetes_recall": 0.5720518688024409,
+        "diabetes_precision": 0.4161732401613401
+      },
+      "macro_f1_drop": 0.0016862001854378583,
+      "macro_f1_shuffle_std": 0.0006068643001832208,
+      "diabetes_recall_drop": 0.006803966437833764,
+      "repetitions": [
+        {
+          "macro_f1": 0.3700171657361667,
+          "accuracy": 0.8012889638811007,
+          "diabetes_recall": 0.5723569794050343,
+          "diabetes_precision": 0.4156474341930338
+        },
+        {
+          "macro_f1": 0.3696068486906925,
+          "accuracy": 0.8014158304048311,
+          "diabetes_recall": 0.5709839816933638,
+          "diabetes_precision": 0.4157835099646737
+        },
+        {
+          "macro_f1": 0.37104934677733714,
+          "accuracy": 0.8020121030663638,
+          "diabetes_recall": 0.5728146453089245,
+          "diabetes_precision": 0.41708877632631297
+        }
+      ]
+    },
+    {
+      "fields": [
+        "INCOME_LEVEL"
+      ],
+      "display_names": [
+        "Thu nhập hộ gia đình (USD/năm)"
+      ],
+      "shuffled_mean": {
+        "macro_f1": 0.3687492050196303,
+        "accuracy": 0.8012509039239816,
+        "diabetes_recall": 0.5706788710907704,
+        "diabetes_precision": 0.415819720634692
+      },
+      "macro_f1_drop": 0.003161448900539654,
+      "macro_f1_shuffle_std": 0.0016256829576606836,
+      "diabetes_recall_drop": 0.008176964149504196,
+      "repetitions": [
+        {
+          "macro_f1": 0.3680300887596288,
+          "accuracy": 0.801390457100085,
+          "diabetes_recall": 0.5724485125858123,
+          "diabetes_precision": 0.41665556295802797
+        },
+        {
+          "macro_f1": 0.36721762024871274,
+          "accuracy": 0.8009591109194018,
+          "diabetes_recall": 0.5697940503432495,
+          "diabetes_precision": 0.41508301660332064
+        },
+        {
+          "macro_f1": 0.37099990605054933,
+          "accuracy": 0.801403143752458,
+          "diabetes_recall": 0.5697940503432495,
+          "diabetes_precision": 0.4157205823427274
+        }
+      ]
+    },
+    {
+      "fields": [
+        "MARITAL_STATUS"
+      ],
+      "display_names": [
+        "Tình trạng hôn nhân"
+      ],
+      "shuffled_mean": {
+        "macro_f1": 0.3675783365173069,
+        "accuracy": 0.7991872084713006,
+        "diabetes_recall": 0.5847749809305873,
+        "diabetes_precision": 0.41376571540532914
+      },
+      "macro_f1_drop": 0.004332317402863051,
+      "macro_f1_shuffle_std": 0.0011190660165431218,
+      "diabetes_recall_drop": -0.00591914569031271,
+      "repetitions": [
+        {
+          "macro_f1": 0.3684479053056264,
+          "accuracy": 0.7995255192012484,
+          "diabetes_recall": 0.5842562929061785,
+          "diabetes_precision": 0.41439979224826334
+        },
+        {
+          "macro_f1": 0.36599840989798127,
+          "accuracy": 0.7987008867970009,
+          "diabetes_recall": 0.5845308924485126,
+          "diabetes_precision": 0.4129324280633689
+        },
+        {
+          "macro_f1": 0.3682886943483132,
+          "accuracy": 0.7993352194156528,
+          "diabetes_recall": 0.5855377574370709,
+          "diabetes_precision": 0.41396492590435513
+        }
+      ]
+    },
+    {
+      "fields": [
+        "INSR_STATUS"
+      ],
+      "display_names": [
+        "Bảo hiểm y tế tại Mỹ"
+      ],
+      "shuffled_mean": {
+        "macro_f1": 0.3703440136240164,
+        "accuracy": 0.7993605927203989,
+        "diabetes_recall": 0.5836460717009916,
+        "diabetes_precision": 0.41269015436319106
+      },
+      "macro_f1_drop": 0.0015666402961535542,
+      "macro_f1_shuffle_std": 0.0010658148595457356,
+      "diabetes_recall_drop": -0.004790236460716968,
+      "repetitions": [
+        {
+          "macro_f1": 0.37141268080303386,
+          "accuracy": 0.7994113393298911,
+          "diabetes_recall": 0.5838901601830664,
+          "diabetes_precision": 0.4125598240848532
+        },
+        {
+          "macro_f1": 0.37073022596905475,
+          "accuracy": 0.7989799931492078,
+          "diabetes_recall": 0.5830663615560641,
+          "diabetes_precision": 0.4121643481074086
+        },
+        {
+          "macro_f1": 0.36888913409996077,
+          "accuracy": 0.7996904456820979,
+          "diabetes_recall": 0.5839816933638444,
+          "diabetes_precision": 0.4133462908973113
+        }
+      ]
+    },
+    {
+      "fields": [
+        "DCTR_STATUS"
+      ],
+      "display_names": [
+        "Bác sĩ chăm sóc thường xuyên"
+      ],
+      "shuffled_mean": {
+        "macro_f1": 0.3698130289685157,
+        "accuracy": 0.8023334982598141,
+        "diabetes_recall": 0.5696109839816934,
+        "diabetes_precision": 0.41901991105982533
+      },
+      "macro_f1_drop": 0.0020976249516542755,
+      "macro_f1_shuffle_std": 0.0005040690381399687,
+      "diabetes_recall_drop": 0.00924485125858121,
+      "repetitions": [
+        {
+          "macro_f1": 0.3693104772688358,
+          "accuracy": 0.8022277761567055,
+          "diabetes_recall": 0.5697025171624714,
+          "diabetes_precision": 0.418729817007535
+        },
+        {
+          "macro_f1": 0.36962645811609707,
+          "accuracy": 0.8021770295472134,
+          "diabetes_recall": 0.5693363844393593,
+          "diabetes_precision": 0.4187424262824828
+        },
+        {
+          "macro_f1": 0.37050215152061416,
+          "accuracy": 0.8025956890755236,
+          "diabetes_recall": 0.5697940503432495,
+          "diabetes_precision": 0.4195874898894581
+        }
+      ]
+    },
+    {
+      "fields": [
+        "COST_STATUS"
+      ],
+      "display_names": [
+        "Từng không thể khám vì chi phí"
+      ],
+      "shuffled_mean": {
+        "macro_f1": 0.36991242061795643,
+        "accuracy": 0.8004093559832368,
+        "diabetes_recall": 0.5823951182303585,
+        "diabetes_precision": 0.4148666563955386
+      },
+      "macro_f1_drop": 0.001998233302213548,
+      "macro_f1_shuffle_std": 0.00016729294815528048,
+      "diabetes_recall_drop": -0.0035392829900838807,
+      "repetitions": [
+        {
+          "macro_f1": 0.36967929208680084,
+          "accuracy": 0.8001091052104081,
+          "diabetes_recall": 0.5820594965675058,
+          "diabetes_precision": 0.4142940908202489
+        },
+        {
+          "macro_f1": 0.37006389493544867,
+          "accuracy": 0.8005023914339723,
+          "diabetes_recall": 0.5826086956521739,
+          "diabetes_precision": 0.4149282920469361
+        },
+        {
+          "macro_f1": 0.3699940748316196,
+          "accuracy": 0.8006165713053297,
+          "diabetes_recall": 0.5825171624713958,
+          "diabetes_precision": 0.41537758631943084
+        }
+      ]
+    },
+    {
+      "fields": [
+        "CHKP_STATUS"
+      ],
+      "display_names": [
+        "Lần khám định kỳ gần nhất"
+      ],
+      "shuffled_mean": {
+        "macro_f1": 0.36901502707762246,
+        "accuracy": 0.803784005514465,
+        "diabetes_recall": 0.5512433257055682,
+        "diabetes_precision": 0.4207115857429047
+      },
+      "macro_f1_drop": 0.0028956268425475162,
+      "macro_f1_shuffle_std": 0.0002604548576023085,
+      "diabetes_recall_drop": 0.027612509534706398,
+      "repetitions": [
+        {
+          "macro_f1": 0.3687432193150357,
+          "accuracy": 0.804029280793677,
+          "diabetes_recall": 0.5509382151029748,
+          "diabetes_precision": 0.42146908479798334
+        },
+        {
+          "macro_f1": 0.36893565089848035,
+          "accuracy": 0.8036359945701128,
+          "diabetes_recall": 0.551304347826087,
+          "diabetes_precision": 0.4202483951995534
+        },
+        {
+          "macro_f1": 0.3693662110193514,
+          "accuracy": 0.8036867411796049,
+          "diabetes_recall": 0.551487414187643,
+          "diabetes_precision": 0.42041727723117717
+        }
+      ]
+    },
+    {
+      "fields": [
+        "EDUCATION_LEVEL",
+        "EMPLOYMENT_STATUS",
+        "INCOME_LEVEL",
+        "MARITAL_STATUS",
+        "INSR_STATUS",
+        "DCTR_STATUS",
+        "COST_STATUS",
+        "CHKP_STATUS"
+      ],
+      "display_names": [
+        "Trình độ học vấn",
+        "Tình trạng việc làm",
+        "Thu nhập hộ gia đình (USD/năm)",
+        "Tình trạng hôn nhân",
+        "Bảo hiểm y tế tại Mỹ",
+        "Bác sĩ chăm sóc thường xuyên",
+        "Từng không thể khám vì chi phí",
+        "Lần khám định kỳ gần nhất"
+      ],
+      "shuffled_mean": {
+        "macro_f1": 0.35821973755008196,
+        "accuracy": 0.8008068710909253,
+        "diabetes_recall": 0.5321128909229597,
+        "diabetes_precision": 0.4089861065585428
+      },
+      "macro_f1_drop": 0.013690916370088013,
+      "macro_f1_shuffle_std": 0.0006933092209753792,
+      "diabetes_recall_drop": 0.04674294431731496,
+      "repetitions": [
+        {
+          "macro_f1": 0.3578651106321201,
+          "accuracy": 0.8008829910051635,
+          "diabetes_recall": 0.5319908466819222,
+          "diabetes_precision": 0.40958421423537705
+        },
+        {
+          "macro_f1": 0.35918869254765645,
+          "accuracy": 0.8004643314768533,
+          "diabetes_recall": 0.5299771167048055,
+          "diabetes_precision": 0.4074021953278919
+        },
+        {
+          "macro_f1": 0.35760540947046915,
+          "accuracy": 0.8010732907907591,
+          "diabetes_recall": 0.534370709382151,
+          "diabetes_precision": 0.40997191011235956
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Measures dependence of this already trained model, not causal effects or benefit after retraining",
+    "Correlated fields can share information; permutation can produce unusual combinations",
+    "Shuffle variation is not a clinical confidence interval; no external validation",
+    "Previous 8/12/26 comparison removes multiple fields together and does not prove every one of the 26 is necessary"
+  ]
+}
